@@ -1,0 +1,18 @@
+{
+    "type": "create:filling",
+    "ingredients": [
+        {
+            "type": "neoforge:tag",
+            "amount": 125,
+            "tag": "c:redstone_acid"
+        },
+        {
+            "item": "minecraft:exposed_copper"
+        }
+    ],
+    "results": [
+        {
+            "item": "minecraft:weathered_copper"
+        }
+    ]
+}

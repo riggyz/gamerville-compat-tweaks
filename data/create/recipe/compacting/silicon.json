@@ -1,0 +1,16 @@
+{
+    "type": "create:compacting",
+    "ingredients": [
+        {
+            "fluid": "c:liquid_silicon",
+            "amount": 90,
+            "type": "neoforge:tag"
+        }
+    ],
+    "results": [
+        {
+            "tag": "c:silicon"
+        }
+    ],
+    "heatRequirement": "none"
+}

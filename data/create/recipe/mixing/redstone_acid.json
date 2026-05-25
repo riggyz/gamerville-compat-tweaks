@@ -1,0 +1,21 @@
+{
+    "type": "create:mixing",
+    "ingredients": [
+        {
+            "tag": "c:dusts/redstone"
+        },
+        {
+            "type": "neoforge:single",
+            "amount": 250,
+            "fluid": "minecraft:water"
+        }
+    ],
+    "results": [
+        {
+            "type": "neoforge:single",
+            "amount": 250,
+            "fluid": "immersiveengineering:redstone_acid"
+        }
+    ],
+    "heatRequirement": "heated"
+}

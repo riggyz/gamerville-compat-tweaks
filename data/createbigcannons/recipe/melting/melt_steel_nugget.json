@@ -1,0 +1,25 @@
+{
+  "type": "createbigcannons:melting",
+  "conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:nuggets/steel"
+      }
+    }
+  ],
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "tag": "c:nuggets/steel"
+    }
+  ],
+  "processingTime": 20,
+  "results": [
+    {
+      "amount": 10,
+      "fluid": "tfmg:molten_steel"
+    }
+  ]
+}

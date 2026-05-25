@@ -1,0 +1,19 @@
+{
+    "type": "create:mixing",
+    "ingredients": [
+        {
+            "tag": "c:ingots/copper"
+        },
+        {
+            "tag": "c:ingots/aluminum"
+        }
+    ],
+    "results": [
+        {
+            "type": "neoforge:single",
+            "fluid": "createbigcannons:molten_bronze",
+            "amount": 90
+        }
+    ],
+    "heatRequirement": "heated"
+}

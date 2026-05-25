@@ -1,0 +1,16 @@
+{
+    "type": "create:compacting",
+    "ingredients": [
+        {
+            "fluid": "neoforge:phenolic_resin",
+            "amount": 250,
+            "type": "neoforge:single"
+        }
+    ],
+    "results": [
+        {
+            "item": "immersiveengineering:plate_duroplast"
+        }
+    ],
+    "heatRequirement": "heated"
+}
