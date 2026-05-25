@@ -1,0 +1,26 @@
+{
+    "type": "create:mixing",
+    "ingredients": [
+        {
+            "tag": "c:nuggets/copper"
+        },
+        {
+            "tag": "c:nuggets/copper"
+        },
+        {
+            "tag": "c:nuggets/copper"
+        },
+        {
+            "type": "neoforge:tag",
+            "amount": 250,
+            "tag": "c:phenolic_resin"
+        }
+    ],
+    "results": [
+        {
+            "count": 2,
+            "item": "immersiveengineering:empty_shell"
+        }
+    ],
+    "heatRequirement": "none"
+}

@@ -1,0 +1,62 @@
+{
+    "type": "create:mixing",
+    "ingredients": [
+        {
+            "item": "minecraft:blackstone"
+        },
+        {
+            "tag": "c:nuggets/gold"
+        },
+        {
+            "tag": "c:nuggets/gold"
+        },
+        {
+            "tag": "c:nuggets/gold"
+        },
+        {
+            "tag": "c:nuggets/gold"
+        },
+        {
+            "tag": "c:nuggets/gold"
+        },
+        {
+            "tag": "c:nuggets/gold"
+        },
+        {
+            "tag": "c:nuggets/gold"
+        },
+        {
+            "tag": "c:nuggets/gold"
+        },
+        {
+            "tag": "c:nuggets/gold"
+        },
+        {
+            "tag": "c:nuggets/gold"
+        },
+        {
+            "tag": "c:nuggets/gold"
+        },
+        {
+            "tag": "c:nuggets/gold"
+        },
+        {
+            "tag": "c:nuggets/gold"
+        },
+        {
+            "tag": "c:nuggets/gold"
+        },
+        {
+            "tag": "c:nuggets/gold"
+        },
+        {
+            "tag": "c:nuggets/gold"
+        }
+    ],
+    "results": [
+        {
+            "item": "minecraft:gilded_blackstone"
+        }
+    ],
+    "heatRequirement": "heated"
+}

@@ -1,0 +1,20 @@
+{
+    "type": "create:mixing",
+    "ingredients": [
+        {
+            "tag": "neoforge:fabric_hemp"
+        },
+        {
+            "type": "neoforge:tag",
+            "amount": 125,
+            "fluid": "c:plantoil"
+        }
+    ],
+    "results": [
+        {
+            "count": 1,
+            "item": "immersiveengineering:ersatz_leather"
+        }
+    ],
+    "heatRequirement": "none"
+}

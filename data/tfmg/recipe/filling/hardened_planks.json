@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "tag": "forge:treated_wood"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "immersiveengineering:creosote"
+    }
+  ],
+  "results": [
+    {
+      "item": "tfmg:hardened_planks"
+    }
+  ]
+}
