@@ -1,6 +1,6 @@
 {
   "type": "createbigcannons:melting",
-  "conditions": [
+  "neoforge:conditions": [
     {
       "type": "neoforge:not",
       "value": {
@@ -9,17 +9,17 @@
       }
     }
   ],
-  "heatRequirement": "heated",
+  "heat_requirement": "heated",
   "ingredients": [
     {
       "tag": "c:nuggets/steel"
     }
   ],
-  "processingTime": 20,
+  "processing_time": 20,
   "results": [
     {
-      "amount": 10,
-      "fluid": "tfmg:molten_steel"
+      "id": "tfmg:molten_steel",
+      "amount": 10
     }
   ]
 }
