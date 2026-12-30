@@ -18,8 +18,8 @@
   "processing_time": 180,
   "results": [
     {
-      "amount": 90,
-      "fluid": "tfmg:molten_steel"
+      "id": "tfmg:molten_steel",
+      "amount": 90
     }
   ]
 }

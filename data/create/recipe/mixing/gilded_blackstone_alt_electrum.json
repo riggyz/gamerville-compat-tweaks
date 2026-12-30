@@ -16,8 +16,8 @@
     ],
     "results": [
         {
-            "item": "minecraft:gilded_blackstone"
+            "id": "minecraft:gilded_blackstone"
         }
     ],
-    "heatRequirement": "superheated"
+    "heat_requirement": "superheated"
 }

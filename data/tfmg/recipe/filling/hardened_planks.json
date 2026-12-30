@@ -2,17 +2,17 @@
   "type": "create:filling",
   "ingredients": [
     {
-      "tag": "forge:treated_wood"
+      "tag": "minecraft:planks"
     },
     {
       "type": "neoforge:single",
       "amount": 250,
-      "fluid": "immersiveengineering:creosote"
+      "fluid": "tfmg:creosote"
     }
   ],
   "results": [
     {
-      "item": "tfmg:hardened_planks"
+      "id": "tfmg:hardened_planks"
     }
   ]
 }

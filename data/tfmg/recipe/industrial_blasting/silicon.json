@@ -1,16 +1,16 @@
 {
   "type": "tfmg:industrial_blasting",
-  "hotAirUsage": 0,
+  "hot_air_usage": 0,
   "ingredients": [
     {
       "tag": "ae2:all_quartz"
     }
   ],
-  "processingTime": 5,
+  "processing_time": 5,
   "results": [
     {
-      "amount": 90,
-      "fluid": "tfmg:liquid_silicon"
+      "id": "tfmg:liquid_silicon",
+      "amount": 90
     }
   ]
 }

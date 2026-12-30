@@ -1,13 +1,15 @@
 {
-	"type":"createaddition:charging",
-	"input": {
-      	"item": "tfmg:magnetic_alloy_ingot",
-		"count": 1
-	},
-	"result": {
-		"item": "tfmg:magnet",
-		"count": 1
-	},
+	"type": "createaddition:charging",
+	"ingredients": [
+		{
+			"item": "tfmg:magnetic_alloy_ingot"
+		}
+	],
+	"results": [
+		{
+			"id": "tfmg:magnet"
+		}
+	],
 	"energy": 5000,
-	"maxChargeRate": 500
+	"max_charge_rate": 500
 }
